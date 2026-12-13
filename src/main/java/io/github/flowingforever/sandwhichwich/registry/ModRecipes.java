@@ -14,11 +14,11 @@ public final class ModRecipes {
 			new RecipeSerializer<>(SandwichCraftingRecipe.CODEC, SandwichCraftingRecipe.STREAM_CODEC)
 	);
 
-//	public static final RecipeSerializer<WrapCraftingRecipe> WRAP_CRAFTING = Registry.register(
-//			BuiltInRegistries.RECIPE_SERIALIZER,
-//			Sandwhichwich.id("crafting_special_wrap"),
-//			new RecipeSerializer<>(WrapCraftingRecipe.CODEC, WrapCraftingRecipe.STREAM_CODEC)
-//	);
+	public static final RecipeSerializer<WrapCraftingRecipe> WRAP_CRAFTING = Registry.register(
+			BuiltInRegistries.RECIPE_SERIALIZER,
+			Sandwhichwich.id("crafting_special_wrap"),
+			new RecipeSerializer<>(WrapCraftingRecipe.CODEC, WrapCraftingRecipe.STREAM_CODEC)
+	);
 
 	private ModRecipes() {
 	}
