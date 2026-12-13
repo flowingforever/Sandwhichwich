@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cooked_cod",
+    "minecraft:cooked_salmon",
+    "minecraft:cod",
+    "minecraft:salmon",
+    "minecraft:tropical_fish",
+    "minecraft:dried_kelp",
+    "minecraft:kelp",
+    { "id": "farmersdelight:cooked_cod_slice", "required": false },
+    { "id": "farmersdelight:cod_slice", "required": false },
+    { "id": "farmersdelight:cooked_salmon_slice", "required": false },
+    { "id": "farmersdelight:salmon_slice", "required": false },
+    { "id": "culturaldelights:cooked_calamari", "required": false },
+    { "id": "culturaldelights:raw_calamari", "required": false },
+    { "id": "culturaldelights:cooked_squid", "required": false },
+    { "id": "culturaldelights:squid", "required": false },
+    { "id": "#c:foods/cooked_fish", "required": false },
+    { "id": "#c:foods/raw_fish", "required": false },
+    { "id": "#c:foods/seafood", "required": false }
+  ]
+}

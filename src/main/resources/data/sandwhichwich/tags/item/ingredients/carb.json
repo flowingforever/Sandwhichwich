@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:baked_potato",
+    "minecraft:potato",
+    "minecraft:bread",
+    "minecraft:cookie",
+    "minecraft:pumpkin_pie",
+    "minecraft:wheat",
+    { "id": "farmersdelight:cooked_rice", "required": false },
+    { "id": "farmersdelight:rice", "required": false },
+    { "id": "farmersdelight:raw_pasta", "required": false },
+    { "id": "farmersdelight:wheat_dough", "required": false },
+    { "id": "farmersdelight:pie_crust", "required": false },
+    { "id": "farmersdelight:sweet_berry_cookie", "required": false },
+    { "id": "farmersdelight:honey_cookie", "required": false },
+    { "id": "culturaldelights:corn_cob", "required": false },
+    { "id": "culturaldelights:popcorn", "required": false },
+    { "id": "culturaldelights:tortilla_chips", "required": false },
+    { "id": "culturaldelights:elote", "required": false },
+    { "id": "culturaldelights:rice_ball", "required": false },
+    { "id": "#c:foods/bread", "required": false },
+    { "id": "#c:foods/pasta", "required": false },
+    { "id": "#c:crops/grain", "required": false },
+    { "id": "#c:crops/rice", "required": false },
+    { "id": "#c:crops/corn", "required": false },
+    { "id": "#c:crops/potato", "required": false }
+  ]
+}

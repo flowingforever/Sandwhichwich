@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sandwhichwich:item/wrap_meat_carb"
+  }
+}

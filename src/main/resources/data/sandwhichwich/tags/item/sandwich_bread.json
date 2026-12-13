@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:bread",
+    {
+      "id": "#c:foods/bread",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:rustic_loaf_slice",
+      "required": false
+    }
+  ]
+}

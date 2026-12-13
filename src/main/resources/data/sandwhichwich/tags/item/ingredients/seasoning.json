@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:sugar",
+    "minecraft:honey_bottle",
+    "minecraft:milk_bucket",
+    { "id": "farmersdelight:milk_bottle", "required": false },
+    { "id": "farmersdelight:tomato_sauce", "required": false },
+    { "id": "culturaldelights:salt", "required": false },
+    { "id": "culturaldelights:vinegar", "required": false }
+  ]
+}
