@@ -1,9 +1,9 @@
 # Sandwhichwich
 
-## Setup
+You build a sandwich to eat and it will be a good sandwich. You will be left satiated. You will want more sandwiches to consume. Eat.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+**Requires [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated)!**
 
-## License
+**Requires [Fabric API](https://modrinth.com/mod/fabric-api)!**
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+**Only available for Minecraft 26.4!**
